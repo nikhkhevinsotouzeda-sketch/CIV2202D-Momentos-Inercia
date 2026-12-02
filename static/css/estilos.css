@@ -204,27 +204,10 @@ body {
 
 @media (max-width: 800px) {
 
-  .encabezado-superior {
-    display: flex;
-    flex-direction: row !important;
-    flex-wrap: nowrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-}
-
-.encabezado-superior > img.escudo {
-    width: 48px;
-    height: 48px;
-    object-fit: contain;
-    flex: 0 0 48px;
-}
-
-.texto-encabezado {
-    flex: 1 1 auto;
-    min-width: 0;
-    text-align: center;
-}
+    .encabezado-superior {
+        flex-direction: column;
+        gap: 12px;
+    }
 
     .escudo {
         width: 70px;
@@ -1511,95 +1494,5 @@ summary::after {
     .texto-encabezado .autor-proyecto {
         font-size: 10px;
         letter-spacing: 0.4px;
-    }
-}
-/* ALINEACIÓN DE LOS ESCUDOS DEL ENCABEZADO */
-
-.encabezado-superior {
-    position: relative;
-    display: block !important;
-    min-height: 190px;
-}
-
-.texto-encabezado {
-    width: 100%;
-    text-align: center;
-}
-
-.encabezado-superior > .escudo:first-child {
-    position: absolute;
-    left: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 80px;
-    height: 80px;
-}
-
-.encabezado-superior > .escudo:last-child {
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 80px;
-    height: 80px;
-}
-
-/* =====================================
-   AJUSTE DEFINITIVO DE ESCUDOS
-===================================== */
-
-.encabezado-superior {
-    display: grid !important;
-
-    grid-template-columns: 54px minmax(0, 1fr) 54px !important;
-
-    align-items: center !important;
-    justify-items: center;
-
-    gap: 10px;
-    padding: 12px 14px;
-
-    min-height: 0 !important;
-    position: relative;
-}
-
-/* Ambos escudos */
-.encabezado-superior > img.escudo {
-    position: static !important;
-
-    transform: none !important;
-
-    width: 48px !important;
-    height: 48px !important;
-
-    max-width: 100%;
-    object-fit: contain;
-
-    display: block;
-    margin: 0 auto !important;
-}
-
-/* Texto centrado */
-.texto-encabezado {
-    grid-column: 2;
-    grid-row: 1;
-
-    width: 100%;
-    min-width: 0;
-    text-align: center;
-}
-
-/* Adaptación para celulares */
-@media (max-width: 480px) {
-
-    .encabezado-superior {
-        grid-template-columns: 40px minmax(0, 1fr) 40px !important;
-        gap: 5px;
-        padding: 8px 6px;
-    }
-
-    .encabezado-superior > img.escudo {
-        width: 36px !important;
-        height: 36px !important;
     }
 }
