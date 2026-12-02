@@ -204,10 +204,27 @@ body {
 
 @media (max-width: 800px) {
 
-    .encabezado-superior {
-        flex-direction: column;
-        gap: 12px;
-    }
+  .encabezado-superior {
+    display: flex;
+    flex-direction: row !important;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.encabezado-superior > img.escudo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex: 0 0 48px;
+}
+
+.texto-encabezado {
+    flex: 1 1 auto;
+    min-width: 0;
+    text-align: center;
+}
 
     .escudo {
         width: 70px;
