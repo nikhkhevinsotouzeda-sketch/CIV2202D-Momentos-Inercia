@@ -1,0 +1,14 @@
+
+{
+  "id": "/CIV2202D-Momentos-Inercia/",
+  "name": "Momentos de Inercia - CIV 2202D",
+  "short_name": "Momentos de Inercia",
+  "description": "Herramienta de cálculo de áreas, centroides y momentos de inercia.",
+  "lang": "es",
+  "start_url": "/CIV2202D-Momentos-Inercia/",
+  "scope": "/CIV2202D-Momentos-Inercia/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#ffffff",
+  "theme_color": "#173d68"
+}
