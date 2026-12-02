@@ -2261,10 +2261,7 @@ const resultados = [
         // Redibujar todas las figuras
         dibujarPlano();
 
-        alert(
-            "Figura " + figurasGuardadas.length +
-            " guardada correctamente."
-        );
+    
     });
 
     // =====================================
